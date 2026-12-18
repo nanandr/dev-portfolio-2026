@@ -45,7 +45,7 @@ export default function Home({ data }: { data:PortfolioData }) {
     <>
       <Navbar data={data}/>
       <main className="relative z-10">
-        <Hero data={data} />
+        {/* <Hero data={data} /> */}
         <About data={data} />
         <Projects data={data} />
         <div className="mt-[-80vh]">
